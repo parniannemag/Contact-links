@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ارتباط با من</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background: #f5f5f5;
+            padding: 40px;
+        }
+        .btn {
+            display: block;
+            margin: 15px auto;
+            padding: 15px 25px;
+            width: 260px;
+            font-size: 18px;
+            text-decoration: none;
+            border-radius: 10px;
+            color: white;
+        }
+        .telegram { background: #0088cc; }
+        .whatsapp { background: #25D366; }
+        .call { background: #444; }
+    </style>
+</head>
+<body>
+
+    <h2>ارتباط با من</h2>
+
+    <!-- Telegram -->
+    <a class="btn telegram" href="https://t.me/parniannema">پیام در تلگرام</a>
+
+    <!-- WhatsApp -->
+    <a class="btn whatsapp" href="https://wa.me/989130022210">پیام در واتساپ</a>
+
+    <!-- Call -->
+    <a class="btn call" href="tel:+989130022210">تماس با من</a>
+
+</body>
+</html>
